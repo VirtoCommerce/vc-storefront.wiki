@@ -1,4 +1,5 @@
-### The known theme breaking changes: 
+### The list of known breaking changes for theme syntax and data model: 
+
 - The specialized `form` tag has been removed 
 ```
 {% form 'login' %}{% endform %}`
