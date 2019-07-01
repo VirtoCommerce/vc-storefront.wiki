@@ -9,7 +9,7 @@ _Replace to:_
 <form accept-charset="UTF-8" action="{{ '~/account/login' | absolute_url }}" method="post" id="customer_login" name="customer_login"></form>
 ```
 
-- The `paginate` tag has been replaced to pipe function 
+- The `paginate` tag has been replaced with pipe function 
 ```
 {% paginate collection.products  by 5 %}{% endpaginate %}
 ```
