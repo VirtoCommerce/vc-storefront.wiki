@@ -46,8 +46,9 @@ _Replace to:_
 ```
 {% comment %}
 ``` 
-- replaced interpolation in localization resources from Liqud expression to string format 
-en.default.json
+- replaced interpolation expression for localization resources from `Liqud` syntax to string format `{0}`
+ 
+`en.default.json`
 ```JSON
 ...
  "less": "Under {{ less }}"
