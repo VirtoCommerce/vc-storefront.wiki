@@ -55,7 +55,7 @@ To avoid this use `absolute_url` filter.
       <li><a href="{{ link.url | absolute_url }}">{{ link.title }}</a></li>
 {% endfor %}
 ```
-- current implementation of liquid "date" filter doesn't support _strftime _format. Need to use a standard format for the .net framework instead. https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings
+- current implementation of liquid "date" filter doesn't support [strftime](http://strftime.org/) format. Need to use a standard format for the .net framework instead. https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings
 
 - The WorkContext property `current_page` has a completely different meaning than before, instead of current page number  it is represents a object of the current static page.
 ```
